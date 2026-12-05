@@ -1,0 +1,20 @@
+{
+  "name": "wetext",
+  "package": "wetext",
+  "version": "1.0.0",
+  "title": "مكتبة wetext — مكتبة wetext للغة APL للغة APL",
+  "description": "مكتبة wetext للغة APL. كلمات عربية للغة APL تلف حزمة wetext.",
+  "entry": "wetext_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wetext"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wetext"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wetext"
+}
