@@ -3,7 +3,7 @@
  "package": "wetext",
  "version": "1.0.0",
  "title": "مكتبة wetext للغة APL",
- "description": "مكتبة wetext للغة APL. كلمات عربية للغة APL تلف حزمة wetext.",
+ "description": "معالجة نصوص الكلام وتطبيعها بأسماء عربية: اللغات والقواعد.",
  "entry": "wetext_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
